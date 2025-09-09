@@ -1,0 +1,25 @@
+{
+"manifest_version": 3,
+"name": "LeetCode Explainer",
+"version": "1.0",
+"description": "Explains LeetCode problems in a simple way.",
+"permissions": [
+"activeTab",
+"scripting"
+],
+"action": {
+"default_popup": "index.html",
+"default_icon": {
+"32": "icon.png"
+}
+},
+"icons": {
+"32": "icon.png"
+},
+"web_accessible_resources": [
+{
+"resources": ["App.jsx"],
+"matches": ["<all_urls>"]
+}
+]
+}
